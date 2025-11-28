@@ -5,7 +5,7 @@ import ChatInput from './components/ChatInput'
 import Header from './components/Header'
 import TypingIndicator from './components/TypingIndicator'
 
-const API_URL = import.meta.env.VITE_API_URL || '/api';
+const API_URL = '/api';
 
 function App() {
   const [messages, setMessages] = useState<Message[]>([]);
